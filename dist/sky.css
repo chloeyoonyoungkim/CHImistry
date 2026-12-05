@@ -1,0 +1,123 @@
+.skyBox{margin:48px auto 32px;width:100%;text-align:left}
+.skyBox h2{font-weight:550;font-size:clamp(30px,4vw,46px);margin:0}
+.sky{position:relative;height:clamp(500px,58vw,610px);border-radius:26px;background:radial-gradient(ellipse at center,#55427766,transparent 65%),#18152e;isolation:isolate;margin:20px 0}
+.sky:before{content:"";position:absolute;inset:0;background:radial-gradient(circle,#fff9 1px,transparent 1.3px) 12px 8px/113px 149px,radial-gradient(circle,#ddd0ff88 .8px,transparent 1px) 5px 14px/71px 63px,radial-gradient(circle,#ffc1da66 1px,transparent 1.4px) 36px 23px/157px 91px}
+.sky svg{position:absolute;inset:0;width:100%;height:100%}
+.sky .orb,.sun{position:absolute;transform:translate(-50%,-50%);text-align:center}
+.sky button.orb{width:31%;padding:0;border:0;background:transparent;color:white;font:600 clamp(13px,2vw,18px)/1.2 Raleway,sans-serif;white-space:normal;overflow-wrap:anywhere}
+.orb span{display:block;animation:drift 6s ease-in-out var(--delay) infinite alternate}
+.orb img{display:block;width:clamp(44px,12vw,76px);max-width:85%;aspect-ratio:1;object-fit:contain;padding:clamp(5px,.7vw,9px);background:var(--tone);border-radius:50%;margin:0 auto 7px;box-shadow:0 0 24px color-mix(in srgb,var(--tone) 18%,transparent)}
+.orb:is(:hover,:focus-visible) img{outline:2px solid var(--tone);outline-offset:4px}
+.sun{left:50%;top:48%;font-size:52px;line-height:1;color:#fff;text-shadow:0 0 22px #ddd0ff}
+.sun small{display:block;font-size:19px;font-weight:650}
+@keyframes drift{from{transform:translate(-2px,-6px)}to{transform:translate(3px,6px)}}
+.paused .orb span,.orb:is(:hover,:focus) span{animation-play-state:paused}
+.skyActions{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.skyActions button{font-size:16px;padding:11px 16px}
+#skyDetailBox{background:#25213e;color:white;border:1px solid #ddd0ff;border-radius:22px;width:min(90vw,530px);padding:24px;overflow-wrap:anywhere}
+#skyDetailBox::backdrop{background:#100e21cc}
+#skyDetailBox form{text-align:right}
+#skyDetailBox h2{margin:16px 0}
+@media(prefers-reduced-motion:reduce){.orb span{animation:none}.motionBtn{display:none}}
+.moment{background:#efecff;color:#292044;border-radius:22px;padding:clamp(14px,4vw,30px);margin:22px 0}
+.moment h2{font-size:clamp(23px,4vw,32px);font-weight:650;margin:10px 0 22px}
+.moment label,.moment p,.moment small{font-size:15px;line-height:1.45;display:block}
+.moment select{width:100%;min-width:0;background:white;color:#292044;border:1px solid #c6bfdc;border-radius:11px;font:inherit;padding:11px 5px;margin:4px 0 12px}
+.when{display:grid;grid-template-columns:1.1fr 1fr;gap:8px}.when label{min-width:0}
+.timeGrid{display:grid;grid-template-columns:1.3fr repeat(4,minmax(0,1fr));gap:10px 5px;align-items:center;text-align:center;font:600 clamp(11px,3vw,16px)/1.25 Raleway,sans-serif}
+.timeGrid strong{text-align:left;overflow-wrap:anywhere;font-size:clamp(13px,3vw,17px)}
+.timeGrid button,.timeGrid .tile{display:grid;place-items:center;background:#dcd7ee;color:#302451;border:none;border-radius:9px;margin:0;padding:0;width:100%;min-width:0;height:52px;font:inherit;font-size:19px}
+.timeGrid button[aria-pressed=true]{background:#7962b3;color:white}
+.timeGrid .pink{background:#e29bb9}
+.timeGrid button.lime{background:#c4ea78;color:#243414;font-size:14px}
+.timeGrid button.lime[aria-pressed=true],.timeGrid button:hover:not(:disabled){outline:2px solid #312553;outline-offset:1px}
+.timeGrid button:disabled{font-size:12px;cursor:default}
+.timeNote{background:white;padding:14px;border-radius:12px;line-height:1.5}
+.moment .suggest{width:100%;margin:10px 0;background:#302151;color:white;border:0;border-radius:12px;padding:14px;font-size:17px}
+.moment .suggest:disabled{opacity:.55;cursor:default}
+.moment :focus-visible{outline:3px solid #5935ae;outline-offset:2px}
+.sky button.orb:is(:hover,:focus-visible){outline:none}
+.sky button.orb:focus-visible img{outline:3px solid white;outline-offset:3px}
+.sky .orb img{width:clamp(34px,9vw,52px);padding:clamp(4px,.55vw,6px)}
+.edgeWord{position:absolute;transform:translate(-50%,-50%);background:#201b38;padding:3px 6px;border-radius:9px;font:600 clamp(12px,1.3vw,15px)/1.25 Raleway,sans-serif;pointer-events:none;text-align:center;max-width:21%;overflow-wrap:anywhere}
+@media(max-width:580px){
+.sky .edge2,.sky .edge3{margin-top:-23px;max-width:27%}
+.sky .edge2{margin-left:-2%}.sky .edge3{margin-left:2%}
+.sky line:nth-child(3),.sky line:nth-child(4){visibility:hidden}
+.sky:after{content:"";position:absolute;inset:0;pointer-events:none;z-index:-1;background:center/100% 100% no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' preserveAspectRatio='none'%3E%3Cpath d='M16 46L32 44L50 48L68 44L84 47' fill='none' stroke='%23ddd0ff' opacity='.55' stroke-width='.25' stroke-dasharray='1 1.6'/%3E%3C/svg%3E")}
+.sky .edgeWord{max-width:28%}
+}
+@media(max-width:580px){
+.sky .edgeWord{max-width:42%;padding:2px 3px;font-size:clamp(11px,3vw,13px)}
+.sky .edge0,.sky .edge4{margin-left:-6%}
+.sky .edge1,.sky .edge5{margin-left:6%}
+.sky .edge2,.sky .edge3{margin-top:-29px}
+}
+.beyond{margin:32px 0;padding:26px 0;border-block:1px solid #ffffff30}
+.beyond h2{font-size:clamp(23px,3vw,32px);font-weight:550;margin:0}
+.beyond p{margin:10px 0 18px}
+.skyBox{margin:0 auto 24px}
+.skyBox .backMap{border:none;padding:7px 0;margin-bottom:14px;background:none;color:#ddd0ff}
+.mapControls{display:flex;gap:8px;margin-bottom:10px}
+.mapControls button{min-width:44px;min-height:44px;padding:6px 14px;font-size:17px}
+.viewport{overflow:auto;height:clamp(390px,61dvh,780px);background:#18152e;border-radius:22px;cursor:grab;user-select:none;margin-bottom:16px;overscroll-behavior-x:contain}
+.viewport:active{cursor:grabbing}
+.mapSize{position:relative;overflow:clip}
+.viewport .sky{position:absolute;width:1000px;height:740px;margin:0;transform-origin:top left}
+.viewport .sky button.orb{width:18%;font-size:18px}
+.viewport .orb img{width:52px;padding:6px}
+.viewport .sky .edgeWord{margin:0;max-width:140px;font-size:16px;padding:3px 5px}
+.viewport .sky:after{display:none}
+.viewport .sky line{visibility:visible}
+.viewport .sky button.orb:focus-visible{z-index:2}
+.viewport .sky button.orb{width:13%;overflow-wrap:anywhere}.viewport .sky .edge2,.viewport .sky .edge3{margin-top:-12px}
+.prog{display:grid;gap:12px;margin-bottom:18px}
+.prog label{min-width:0;display:grid;gap:5px;font-size:16px}
+.prog input,.prog select{box-sizing:border-box;width:100%;min-width:0;margin:0;padding:11px;border-radius:12px;font-size:16px}
+.prog .freeCheck{display:flex;align-items:center;gap:10px;min-height:44px;cursor:pointer}
+.prog input[type=checkbox]{width:22px;height:22px;accent-color:#e3f88b}
+.prog small{line-height:1.5;color:#ddd0ff}
+.prog button{justify-self:start;font-size:15px;padding:9px 15px}
+#list .row{scroll-margin-block:90px}
+.skyHead{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px}
+.skyHead .mapControls{margin:0}
+.skyBox .viewport{background:#111127;height:clamp(400px,66dvh,760px)}
+.viewport .sky{width:1120px;height:730px;background:radial-gradient(ellipse at 24% 40%,#34275199,transparent 46%),radial-gradient(ellipse at 81% 72%,#47274366,transparent 39%),radial-gradient(ellipse at 65% 19%,#292747,transparent 36%),#111127;border-radius:0}
+.viewport .sky:before{display:none}
+.viewport .sky svg{width:100%;height:100%;max-width:none;pointer-events:none;overflow:visible}
+.viewport .sky .sun{font-size:34px}
+.viewport .sky button.orb{width:154px;font-size:17px;touch-action:none;cursor:grab;line-height:1.2;transform:translate(-50%,-22px);text-shadow:0 1px 4px #100e23,0 0 5px #100e23}
+.viewport .sky .orb img{width:44px;padding:5px;margin-bottom:9px}
+.viewport .orb span{animation-name:starlight;animation-duration:9s}
+@keyframes starlight{from{transform:translate(-1px,-1.4px)}to{transform:translate(1px,1.4px)}}
+.viewport .sky .faint{opacity:.23}
+.viewport .sky .faint:is(:hover,:focus-visible){opacity:1}
+.viewport .lit img{outline:1.5px solid var(--tone);outline-offset:4px;box-shadow:0 0 32px var(--tone)}
+.viewport .orb[aria-pressed=true] img{outline:3px solid white}
+.keySky{margin-right:auto;display:flex;gap:16px;flex-wrap:wrap;font-size:14px;align-items:center;color:#c7b1ff}
+.keySky span:nth-child(2){color:#e3f88b}.keySky span:nth-child(3){color:#ffaacd}
+#skyPick:not(:empty){display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:12px 0;scroll-margin-bottom:95px}
+#skyPick button{padding:9px 14px;font-size:16px}
+@media(prefers-reduced-motion:reduce){.viewport .orb span{animation:none}}
+.skyBox>p{max-width:none;font-size:17px}.viewport .sky button.orb:active{cursor:grabbing}
+#sparkBox{margin:30px 0 36px;--accent:#ddd0ff}
+.sparkIntro{font-size:18px;line-height:1.5;margin-bottom:20px}
+.sparkCard,.savedSpark{padding:clamp(16px,4vw,24px);background:#342f50;border-radius:22px;overflow-wrap:anywhere}
+.sparkCard #sparkArt{float:right;width:23%;height:66px;object-fit:contain}
+.sparkBrand{color:var(--accent);font-size:15px;font-weight:650}
+.sparkCard h2{font-size:clamp(22px,6vw,29px);font-weight:600;margin:8px 0 20px}
+.sparkCard label{display:block;clear:both;font-size:16px;line-height:1.45}
+.sparkTags{display:flex;flex-wrap:wrap;gap:7px;margin:17px 0}
+.sparkTags button,.savedSpark button{font-size:14px;padding:8px 12px;margin:0;min-height:38px}
+.sparkTags button{border-color:var(--accent);color:var(--accent);background:transparent}
+.sparkTags button[aria-pressed=true],.sparkCard .commitSpark{background:var(--accent);color:#25213e;border-color:var(--accent)}
+.sparkTags button[aria-pressed=true]:before{content:'✓ '}
+.sparkCard textarea,.sparkCard input{display:block;width:100%;box-sizing:border-box;background:#fff;color:#25213e;border:0;border-radius:13px;padding:13px;font:500 16px/1.45 Raleway,sans-serif;margin:7px 0 17px}
+.sparkCard textarea{resize:vertical}
+.sparkCard .commitSpark{width:100%;font-size:17px;padding:12px;margin:0}
+.sparkCard small{display:block;text-align:center;margin-top:12px;font-size:14px}
+#sparkStatus:not(:empty){margin-top:16px;color:#e3f88b}
+.savedSpark{margin:12px 0;border-left:4px solid var(--accent)}
+.savedSpark small{display:block;color:var(--accent);margin-bottom:12px}
+.savedSpark p{white-space:pre-wrap;font-size:17px}
+.savedSpark button+button{margin-left:10px}

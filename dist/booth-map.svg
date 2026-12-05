@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 410" role="img" aria-labelledby="title">
+<title id="title">Proposed photo booth beside registration</title>
+<rect width="760" height="410" fill="#fff"/>
+<path fill="#e3e3e5" d="M107 53H650L734 344H420V321H340V344H25Z"/>
+<path fill="white" d="M134 85H624L686 309H75Z"/>
+<path fill="#c4c4c8" d="M159 105H353V254H112Z"/>
+<path fill="#ddd0ff" d="M369 105H604L646 254H369Z"/>
+<g fill="#25213e" font-family="Arial,sans-serif" text-anchor="middle" font-size="27">
+<text x="237" y="228">Registration</text><text x="500" y="228" font-weight="bold">Photo booth</text>
+<text x="380" y="390">Entrance</text>
+</g>
+<g stroke="#25213e" stroke-width="4" fill="white" stroke-linejoin="round">
+<path d="M206 161H268V188H206Z"/><circle cx="237" cy="132" r="10"/><path d="M218 161V155Q237 133 256 155V161"/>
+<path d="M467 143H484L490 134H510L516 143H533V188H467Z"/><circle cx="500" cy="165" r="14"/>
+<path d="M380 352V306M368 318L380 306L392 318" fill="none"/>
+<path fill="#e3f88b" d="M500 116C490 103 465 79 465 56A35 35 0 0 1 535 56C535 79 510 103 500 116Z"/><circle cx="500" cy="56" r="11" fill="#25213e"/>
+</g></svg>
